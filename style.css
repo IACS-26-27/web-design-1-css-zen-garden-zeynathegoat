@@ -29,7 +29,9 @@ a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
  }
 
  /* umbrella is measured from here */
-
+ /* AI-generated code starts here — tool: EcoGPT Student prompt: "css shape" umbrella like a Turks and Caicos beach photo. */
+/* ...the header::after block above... */
+/* AI-generated code ends here */
  header::after {
    content: "";
    position: absolute;
@@ -44,7 +46,3 @@ a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
        #b08d57 0deg 12deg,
        #8a6a3f 12deg 24deg);
  }
- /* AI-generated code starts here — tool: EcoGPT
-   Student prompt: "css shape" umbrella like a Turks and Caicos beach photo. */
- /* ...the header::after block above... */
- /* AI-generated code ends here */
